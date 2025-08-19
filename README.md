@@ -1,2 +1,11 @@
-# compliance-verification-cli
-Cross-platform CLI tool for querying compliance APIs, verifying integrity offline, and writing tamper-proof audit logs.
+```markdown
+# Compliance Verification CLI
+
+A lightweight CLI tool for compliance checks.  
+- Queries compliance APIs  
+- Runs offline integrity checks  
+- Stores results in tamper-proof logs  
+
+### Usage
+```bash
+compliance verify --source api.json --offline
